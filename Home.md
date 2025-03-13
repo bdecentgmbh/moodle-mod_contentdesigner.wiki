@@ -575,6 +575,44 @@ This setting helps users navigate the content efficiently based on their current
 
 The TOC progress bar visually tracks the student’s chapter progress through the course, updating as they complete chapters. It remains visible in the sticky position, even when the table of contents (TOC) block is hidden during page scrolling, ensuring it remains easily accessible for students to monitor their progress without distractions.is in its sticky position, ensuring it remains easily accessible.
 
+## Rating
+
+The Rating Element in Content Designer allows learners to provide feedback or responses using a predefined scale. It enables instructors to collect quantitative or qualitative input from students, making it useful for assessments, surveys, and engagement tracking. The element supports various configuration options, including scale selection, response visibility, and rating modifications, ensuring flexibility in different learning scenarios.
+
+![rating-element-settings](https://github.com/user-attachments/assets/5f7f80e3-ef69-447f-8bcd-009f069151ed)
+
+1. **Scale**
+
+    The Scale setting allows you to select a rating scale from Moodle’s predefined scales or use a numeric scale. This determines the available response options for students. Once a response has been submitted, the selected scale cannot be changed, ensuring consistency in collected data. It is important to select the appropriate scale before any responses are recorded, as modifications afterward will not be possible.
+
+2. **Choose the Numeric Count**
+
+    When the scale is set to the numeric option, you can specify a range between 1 and 10 to define the possible rating values. This allows students to provide precise numerical feedback based on the selected range. Once a response has been submitted, the numeric range cannot be changed, so it is important to configure it correctly before students begin responding.
+
+3. **Description**
+
+    The Description field allows you to provide additional context or instructions for the rating element. This text can help students understand the purpose of the rating and how they should respond. 
+
+4. **Change rating**
+
+    The Change Rating setting determines whether students can modify their responses after submission. By default, this option is disabled, meaning students can only submit their rating once. If enabled, students will have the flexibility to update their rating at any time. This setting is useful in scenarios where feedback may change over time or when students need the opportunity to reassess their responses.
+
+5. **Label**
+
+    The Label setting allows you to assign a unique identifier to the rating element for reporting and data analysis purposes. This label is not displayed to students within the content but is used to compare data across different courses
+
+6. **Variables**
+
+    The Variables setting allows you to associate the rating element with predefined variables available in the current course category. These variables can be used for advanced reporting, data tracking, and dynamic content adaptation. By linking a rating element to specific variables, you can analyze responses across different contexts and enhance the integration of user input within the learning environment. This setting supports multi-selection, enabling you to associate multiple variables with a single rating element as needed.
+
+7. **Show Results After Submission**
+
+    The Show Results After Submission setting determines whether students can view aggregated responses after submitting their own rating. This setting provides different options for displaying results based on the intended use of the rating element.
+    - **Disabled (Default):** When set to Disabled, students will not see any results after submitting their response.
+    - **Average:** If Average is selected, students will see the average response visually represented on the scale, along with a numerical value displayed below the scale. This option is best suited for numerical rating scales.
+    - **Count:** If Count is selected, students will see which response was chosen most frequently, both visually on the scale and as text below it. This option is ideal for non-numerical rating scales.
+
+![rating](https://github.com/user-attachments/assets/fe666345-ad9b-4e9b-8242-634d755afdeb)
 
 ## Outro
 The Outro in Content Designer is the final element or section within a chapter or activity that provides closure to the content. The outro serves as a conclusion and helps learners reflect on what they have learned while guiding them to the next phase of the course module.
@@ -614,3 +652,85 @@ The Outro in Content Designer is the final element or section within a chapter o
 Content Designer Reports provide valuable insights into how students interact with learning materials. These reports track student progress, showing completed activities and the last access time for each activity. They help instructors monitor learner engagement and ensure that all required tasks are finished. Reports can be customized to focus on specific students, offering a detailed overview of performance and progress throughout the course module.
 
 ![content-designer-report](https://github.com/user-attachments/assets/a3877d80-1056-410d-8546-c93dcac0abd4)
+
+# Variables
+
+Each element in Content Designer can be associated with a variable to facilitate reporting and data analysis. Variables enable structured tracking of learner interactions and allow for meaningful comparisons across different activities and courses.
+
+You can navigate to the Manage Variables page through:
+<br>"*`Site administration > Grades > Variables`*"
+
+## Create Variables
+
+1. **Full Name**
+
+    The Full Name of a variable is a descriptive label that clearly defines its purpose within Content Designer. It helps administrators and educators understand what the variable represents in reports and analytics. For example, a variable tracking learner engagement might have a full name like "Learning Experience". 
+
+2. **Short Name**
+
+    The Short Name of a variable is a unique identifier used for reference within Content Designer. It serves as a concise version of the Full Name and must be distinct across all variables. For example, if the full name is "Learning Experience", the short name could be "LX". This short name is primarily used in reports and internal processing for easier data handling and organization.
+
+3. **Type**
+
+    The Type of a variable defines its classification and how it is used within Content Designer. It determines the kind of data the variable represents and how it interacts with reporting and course settings.
+
+    - **Not Specified:** For general-purpose variables without a predefined type.
+    - **Course Role:** Links the variable to a specific role within the course (e.g., Student, Teacher), populated with all roles available in the course context.
+    - **Custom Category 1-10:** Allows customization based on institutional needs. These categories can be renamed through language customization to fit different use cases.
+
+4. **Description**
+
+    The Description of a variable provides a clear explanation of its purpose and what it measures within Content Designer.This helps administrators and educators understand how the variable is used in reporting and analysis.
+
+5. **Course categories**
+
+    The Course Categories setting determines where a variable is available within Moodle. Administrators can assign a variable to one or more course categories, ensuring it is only accessible within those specific categories.
+
+6. **Status**
+
+    The Status of a variable determines its availability and usage within Content Designer. There are two possible statuses:
+
+    - **Active:** The variable is available for selection in elements and can be used in reporting.
+    - **Archived:** The variable is no longer available for new elements but remains in existing ones. It is still accessible in reports. Archived variables can be restored or permanently deleted.
+
+![create-variable](https://github.com/user-attachments/assets/cf7252ca-1248-4ce1-9eda-8335ff796177)
+
+## Variable Management
+
+The Manage Variables page in Content Designer allows administrators to create, edit, archive, restore, and delete variables used for reporting and analytics
+
+![variable-management](https://github.com/user-attachments/assets/ec51efe2-ff0b-4579-84f5-8824df47586d)
+
+### Active variables
+
+1. **Full Name:** The descriptive name of the variable.
+
+2. **Short Name:** A unique identifier for internal use.
+
+3. **Type:** The classification of the variable (e.g., Course Role, Custom Category).
+
+4. **Description:** A brief explanation of what the variable measures.
+
+5. **Course Categories:** The categories where the variable is available.
+
+6. **Status:** Whether the variable is Active or Archived.
+
+7. **Associated Elements Count:** The number of elements linked to the variable.
+
+8. **Associated Responses Count:** The number of user responses recorded for the variable.
+
+9. **Actions:**
+
+    1. ***Edit:*** Click the "Edit" icon in the table to modify the details of a specific variable.
+
+    2. **Archive:** Click the "Archive" option in the table to move the variable to an archived state, preventing it from being used in new elements while retaining its reporting data.
+
+### Archive variables:
+
+Archiving a variable removes it from active use while preserving its data for reporting. Once archived, the variable cannot be selected in new elements, but it remains available in reports and existing elements.
+
+1. **Actions:** 
+
+    1. ***Delete:*** Click the "Delete" option to permanently remove an archived variable and all its associated data. This action is irreversible.
+
+    2. ***Activte:*** Click the "Active" option to move a specific variable to the "Active" state, making it available for selection in new elements.
