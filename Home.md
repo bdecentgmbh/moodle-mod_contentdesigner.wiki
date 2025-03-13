@@ -655,7 +655,7 @@ Content Designer Reports provide valuable insights into how students interact wi
 
 # Variables
 
-Each element in Content Designer can be associated with a variable to facilitate reporting and data analysis. Variables enable structured tracking of learner interactions and allow for meaningful comparisons across different activities and courses.
+Each rating element in Content Designer can be associated with a variable to facilitate reporting and data analysis. Variables enable structured tracking of learner interactions and allow for meaningful comparisons across different activities and courses.
 
 You can navigate to the Manage Variables page through:
 <br>"*`Site administration > Grades > Variables`*"
